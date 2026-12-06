@@ -10,7 +10,7 @@ I build production web apps, REST & WebSocket APIs, automated payment pipelines 
 * **Backend & Real-Time:** Python, Django, Django REST Framework (DRF), Django Channels (ASGI / Daphne / WebSockets), HMAC Token Auth
 * **Mobile & Frontend:** React Native, Expo (EAS Build & OTA Updates), JavaScript (ES6+), HTML5, CSS3, Bootstrap 5
 * **Databases & Cloud Storage:** PostgreSQL (Neon), MySQL, SQLite, Cloudflare R2 (S3-compatible object storage)
-* **Payments & Automation:** PayMongo API & Webhooks, PayPal IPN/Checkout, Automated SMS/QR Payment Matching
+* **Payments & Automation:** PayMongo API, Xendit API & Webhooks, PayPal IPN/Checkout, Automated SMS/QR Payment Matching
 * **Deployment:** PythonAnywhere, Render, Git / GitHub
 
 ---
