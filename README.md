@@ -19,7 +19,7 @@ I build production web apps, REST & WebSocket APIs, automated payment pipelines 
 
 | Project | Overview | Live Links & Credentials |
 | :--- | :--- | :--- |
-| **[TaskHub]([https://github.com](https://github.com/Aguro72/taskhub))** | Multi-service SaaS, courier logistics hub, cloud document archive (Cloudflare R2), and automated subscription platform powered by PayMongo webhooks, PayPal, and QR/SMS matching. | **[Live Logistics Demo](https://pythonanywhere.com)**<br>Login: `demo` / `demo1234` *(auto-resets every 5 min)* |
+| **[TaskHub](https://github.com/Aguro72/taskhub)** | Multi-service SaaS, courier logistics hub, cloud document archive (Cloudflare R2), and automated subscription platform powered by PayMongo webhooks, PayPal, and QR/SMS matching. | **[Live Logistics Demo](https://pythonanywhere.com)**<br>Login: `demo` / `demo1234` *(auto-resets every 5 min)* |
 | **[WSChat](https://github.com)** | Real-time WebSocket chat backend and web client supporting group channels, 1-to-1 DMs with live unread badges, typing indicators, and cross-app HMAC auth. | **[Live Web App](https://onrender.com)**<br>Logins: `demo` / `demo1234` or `demo2` / `dem12345` |
 | **[WSChat Mobile](https://github.com)** | Native Android app connected to the live WSChat ASGI backend over `wss://` with instant messaging, shared accounts, and OTA updates via EAS Update. | **[Download Android APK (v1.0.0)](https://github.com)**<br>• **[Watch Demo Video](https://youtu.be)** |
 
