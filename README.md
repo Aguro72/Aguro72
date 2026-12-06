@@ -27,7 +27,7 @@ I build production web apps, REST & WebSocket APIs, automated payment pipelines 
 
 ### 🧪 60-Second Recruiter Walkthrough
 
-1. **Test Live Payment & Webhook Unlock:** Visit **[TaskHub Logistics]](https://taskhub.pythonanywhere.com/logistics)** (`demo` / `demo1234`), trigger a subscription prompt, and run a **PayMongo Test Mode** checkout to watch the live webhook verify and unlock access automatically.
+1. **Test Live Payment & Webhook Unlock:** Visit **[TaskHub Logistics](https://taskhub.pythonanywhere.com/logistics)** (`demo` / `demo1234`), trigger a subscription prompt, and run a **PayMongo Test Mode** checkout to watch the live webhook verify and unlock access automatically.
 2. **Test Cross-Platform WebSockets:** Open **[WSChat Web](https://wschat-ik5p.onrender.com)** (`demo` / `demo1234`) in your browser and sign into **[WSChat Mobile](https://github.com/Aguro72/wschat-mobile/releases/tag/v1.0.0)** (`demo2` / `dem12345`) on Android to send real-time messages across devices.
 
 ---
