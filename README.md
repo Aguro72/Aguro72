@@ -1,4 +1,4 @@
-# Hi, I'm Aguro72 👋
+# Hi, I'm Dustin Aguro 👋
 
 **Full-Stack Python / Django & React Native Developer**  
 I build production web apps, REST & WebSocket APIs, automated payment pipelines (PayMongo / PayPal), cloud storage integrations, and cross-platform mobile apps.
